@@ -10,8 +10,8 @@
     <ProjectReference Include="..\DataSolutionAutomation\DataSolutionAutomation.csproj" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Handlebars.Net" Version="2.1.4" />
-    <PackageReference Include="Newtonsoft.Json.Schema" Version="3.0.15" />
+    <PackageReference Include="Handlebars.Net" Version="2.5.0" />
+    <PackageReference Include="Newtonsoft.Json.Schema" Version="3.0.16" />
     <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
   </ItemGroup>
 </Project>
