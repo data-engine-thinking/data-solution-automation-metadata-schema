@@ -13,3 +13,11 @@ overrides:
   # !!omap). astro/starlight already resolve 4.3.1, but @astrojs/internal-helpers
   # still pins 4.3.0; this collapses both onto the fixed release.
   js-yaml: ^4.3.1
+  # Force css-select 7 (and with it domutils 4 and css-what 8) under svgo, which
+  # still asks for css-select ^6. Clears GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr
+  # and related domutils/css-what advisories. svgo only uses the is/selectAll/
+  # selectOne API with its own adapter, which is unchanged in css-select 7; all
+  # 375 svgo 4.1.0 plugin fixtures pass with these versions. Remove once svgo
+  # depends on css-select 7 itself.
+  svgo>css-select: ^7.0.0
+  svgo>css-what: ^8.1.0
